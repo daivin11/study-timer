@@ -1,0 +1,92 @@
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+main{
+  width: 360px;
+  text-align: center;
+  padding: 24px;
+  background: #1e293b;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.35);
+}
+
+.time-circle{
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: #111827;
+  margin: 18px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 0 0 18px rgba(0,0,0,.5);
+  border: 6px solid #22c55e; /* padrão foco */
+  transition: border 0.3s ease;
+}
+
+.focus-mode{
+  border-color: #22c55e; /* verde */
+}
+
+.short-mode{
+  border-color: #3b82f6; /* azul */
+}
+
+.long-mode{
+  border-color: #a855f7; /* roxo */
+}
+
+
+#timer{
+  font-size: 56px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 2px;  
+}
+
+
+button{
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px 16px;
+  margin: 0 4px;
+  border-radius: 6px;
+  transition: background .3s ease;
+}
+button:hover{
+  background: #334155;
+}
+
+#modes{
+  margin-top: 18px;
+}
+
+.mode.active{
+  background: #3b82f6;
+}
+
+
+h1{
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 14px;
+  letter-spacing: 0.3px;
+}
+
+#status{
+  margin-top: 12px;
+  font-size: 14px;
+  opacity: 0.85;
+}
